@@ -1,19 +1,19 @@
 {
   "ankara": {
-    "checkedAt": "2026-12-08T02:53:20.696864+00:00",
-    "status": "ok"
+    "checkedAt": "2026-12-09T03:02:09.940874+00:00",
+    "status": "empty"
   },
   "bursa": {
-    "checkedAt": "2026-12-08T02:53:20.696864+00:00",
-    "status": "ok"
+    "checkedAt": "2026-12-09T03:02:09.940874+00:00",
+    "status": "empty"
   },
   "antalya": {
-    "checkedAt": "2026-12-08T02:53:20.696864+00:00",
-    "status": "ok"
+    "checkedAt": "2026-12-09T03:02:09.940874+00:00",
+    "status": "empty"
   },
   "adana": {
-    "checkedAt": "2026-12-08T02:53:20.696864+00:00",
-    "status": "ok"
+    "checkedAt": "2026-12-09T03:02:09.940874+00:00",
+    "status": "empty"
   },
   "diyarbakir": {
     "checkedAt": "2026-11-25T16:59:03.864917+00:00",
@@ -92,24 +92,24 @@
     "status": "ok"
   },
   "istanbul": {
-    "checkedAt": "2026-12-08T02:53:20.696864+00:00",
-    "status": "ok"
+    "checkedAt": "2026-12-09T03:02:09.940874+00:00",
+    "status": "empty"
   },
   "izmir": {
-    "checkedAt": "2026-12-08T02:53:20.696864+00:00",
-    "status": "ok"
+    "checkedAt": "2026-12-09T03:02:09.940874+00:00",
+    "status": "empty"
   },
   "konya": {
-    "checkedAt": "2026-12-08T02:53:20.696864+00:00",
-    "status": "ok"
+    "checkedAt": "2026-12-09T03:02:09.940874+00:00",
+    "status": "empty"
   },
   "eskisehir": {
-    "checkedAt": "2026-12-08T02:53:20.696864+00:00",
-    "status": "ok"
+    "checkedAt": "2026-12-09T03:02:09.940874+00:00",
+    "status": "empty"
   },
   "kocaeli": {
-    "checkedAt": "2026-12-08T02:53:20.696864+00:00",
-    "status": "ok"
+    "checkedAt": "2026-12-09T03:02:09.940874+00:00",
+    "status": "empty"
   },
   "samsun": {
     "checkedAt": "2026-11-25T17:33:23.982058+00:00",
